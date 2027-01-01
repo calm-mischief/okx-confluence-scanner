@@ -1,5 +1,9 @@
 # Backtest & Stress Test — `4H · F + C` Engine (v2.0)
 
+> **⚠️ Disclaimer — Scanner & Research Tool Only**
+>
+> This repository is **strictly a market scanner and research/educational tool**. It does **not** place trades, manage funds, or provide financial or investment advice. All trading decisions — and **any profits or losses** resulting from using this scanner or its signals/backtest data — are **solely the responsibility of the user**.
+
 All numbers below come from historical OKX `USDT-SWAP` 4H candles pulled from the OKX Public API and tested **before** v2.0 was published. Nothing here is forward-tested, live-money, or predicted — it is a historical simulation of the exact rules now implemented in `okx_scanner.py`.
 
 > **Honest disclaimer:** historical backtests do not guarantee future results. Past performance is not indicative of future returns. The scanner is for research, education, and paper/demo analysis only — it never places, modifies, or cancels a real order, holds no API keys, and is not financial advice.

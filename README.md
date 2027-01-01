@@ -4,6 +4,10 @@ A lightweight, zero-key Python scanner that pulls real-time market structure, tr
 
 No API key required. No paid plan. Standard library only. It reads public market data and never places an order.
 
+> **⚠️ Disclaimer — Scanner & Research Tool Only**
+>
+> This repository is **strictly a market scanner and research/educational tool**. It does **not** place trades, manage funds, or provide financial or investment advice. All trading decisions — and **any profits or losses** resulting from using this scanner or its signals/backtest data — are **solely the responsibility of the user**.
+
 ## What's New in v2.0
 
 - **50-coin universe** — the full backtested list of active OKX `USDT-SWAP` pairs (spot fallback if a swap is unavailable).
